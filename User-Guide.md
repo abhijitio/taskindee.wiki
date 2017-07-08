@@ -31,8 +31,8 @@ Top right corner of Navbar shows user name. There are two options, you can redir
 
 ![](https://s14.postimg.org/ijk4fp4o1/navbar.png)
 
-**Limitations :- **
 
+Limitations :- 
 
 i> We can not drag and drop tasks to change their order. 
 
